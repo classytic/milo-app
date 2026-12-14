@@ -1,5 +1,5 @@
 name: Report a Milo problem
-description: Help us reproduce a problem on Windows
+description: Help us reproduce a problem on Mac or Windows
 body:
   - type: markdown
     attributes:
@@ -7,8 +7,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: Milo and Windows versions
-      placeholder: "Milo 0.1.0, Windows 11 x64"
+      label: Milo version, operating system and chip
+      placeholder: "Milo 0.1.0, macOS with Apple silicon or Intel, or Windows 11 x64"
     validations:
       required: true
   - type: dropdown
