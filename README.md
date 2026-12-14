@@ -1,0 +1,32 @@
+# Milo for Google Meet
+
+Milo is a desktop voice companion. Give it a short brief, bring it into Google Meet and decide when it can speak.
+
+**Windows x64 · 0.1.0 public preview · Free**  
+This installer is unsigned. Windows may show an unknown publisher warning. Follow your device’s security policy. No macOS or Linux installer is available.
+
+[Download for Windows x64](https://github.com/classytic/milo-app/releases/download/v0.1.0/Milo-Windows-x64-0.1.0.exe) · [Release notes and SHA-256](https://github.com/classytic/milo-app/releases/tag/v0.1.0) · [Report a problem](https://github.com/classytic/milo-app/issues/new/choose)
+
+## Your first call
+
+<img src="media/setup.png" width="300" align="right" alt="Choose a name, voice and optional personality in Milo setup">
+
+1. Install Google Chrome and Milo. You can choose **Set up later → Try controls** without a key.
+2. Choose a name and voice. Under **Connect Gemini**, open [Google AI Studio](https://aistudio.google.com/apikey). Stop screen sharing before copying your key. Choose **Check and save**. [Watch the illustrated setup guide](media/setup.mp4).
+3. Try a direct voice call. Your mic stays off until you start. Direct calls have no Milo timer or local transcript.
+4. Ask everyone for permission before bringing Milo into a meeting. Add a brief, paste a Meet link and choose how to join. Some meetings block guests. Sign in to Google in Milo’s separate Chrome profile if needed. Close the sign-in window before joining.
+5. Choose **My cue** and press **Respond now** to speak. Try **By name** for direct questions or **Auto** for questions from the room. Press **Esc** to stop a reply and switch to **Listen only**. Use **Leave** to stop sharing the meeting with Milo.
+
+Each free meeting lasts five minutes from audio readiness, with no daily limit. Only Milo leaves at the limit. Google’s quotas and charges can apply separately. Pro purchases are unavailable during this preview.
+
+<br clear="right">
+
+## What gets shared
+
+Gemini receives audio, available speaker hints, instructions and the context you select, even in Listen only. Google may use free-tier data to improve its products. Use a project appropriate for your meeting. Optional transcript reviews, image questions and web searches share the selected content with Google. Speaker labels and answers can be wrong.
+
+Meet transcripts are plain-text files on your computer when saving is enabled. Manage them and optional six-month cleanup under **Settings → Access**. Milo uses OS encryption for the key when available and otherwise keeps it only for the session.
+
+## Help
+
+Use [Issues](https://github.com/classytic/milo-app/issues) for reproducible bugs and ideas. Issues are public. Never post a key, meeting URL, names, transcript, payment details, or an unredacted screenshot. Contact info@classytic.com privately for security reports. This repository hosts downloads and support materials.

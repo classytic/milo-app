@@ -1,0 +1,31 @@
+name: Report a Milo problem
+description: Help us reproduce a problem on Windows
+body:
+  - type: markdown
+    attributes:
+      value: "This report is public. Leave out keys, links, participant data, transcripts and payment details. Report security issues privately to info@classytic.com."
+  - type: input
+    id: version
+    attributes:
+      label: Milo and Windows versions
+      placeholder: "Milo 0.1.0, Windows 11 x64"
+    validations:
+      required: true
+  - type: dropdown
+    id: context
+    attributes:
+      label: Where did it happen?
+      options:
+        - Setup or installation
+        - Practice or direct voice
+        - Meet as guest
+        - Meet with separate account
+        - Meet with Join here too
+        - History or another feature
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected result and what happened
+      description: Include the speaking mode and language if relevant. Use fictional examples.
+    validations:
+      required: true
