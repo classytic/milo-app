@@ -12,7 +12,7 @@ Milo is a desktop voice companion. Give it a short brief, bring it into Google M
 
 [Release notes and checksums](https://github.com/classytic/milo-app/releases/tag/v0.1.0) · [Setup guide](https://classytic.com/milo/guide) · [Report a problem](https://github.com/classytic/milo-app/issues/new/choose)
 
-**Mac preview.** Open Apple menu → [About This Mac](https://support.apple.com/en-us/116943) to check your chip. Install Google Chrome in `/Applications`. Open the DMG and drag Milo to Applications. These builds are locally signed and have no Apple Developer ID signature or notarization. macOS may block the first launch. Check the [Mac checksums](https://github.com/classytic/milo-app/releases/download/v0.1.0/macOS-SHA256SUMS.txt) and [Apple’s guidance](https://support.apple.com/en-us/102445). If unsure, wait for a notarized build.
+**Mac preview · macOS 13 or later.** Open Apple menu → [About This Mac](https://support.apple.com/en-us/116943) to check your chip. Install Google Chrome in `/Applications`. Open the DMG and drag Milo to Applications. These builds are locally signed and have no Apple Developer ID signature or notarization. macOS may block the first launch. Check the [Mac checksums](https://github.com/classytic/milo-app/releases/download/v0.1.0/macOS-SHA256SUMS.txt) and [Apple’s guidance](https://support.apple.com/en-us/102445). If unsure, wait for a notarized build.
 
 **Windows preview.** The installer is unsigned. Windows may display an unknown publisher warning. Follow your device policy. Linux has no installer yet.
 
